@@ -21,3 +21,8 @@ Thumbs.db
 # IDE
 .idea/
 *.iml
+
+# Secrets
+.cursor/rules/git_key
+*.key
+*.pem
