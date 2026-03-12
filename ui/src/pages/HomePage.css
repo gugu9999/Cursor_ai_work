@@ -1,0 +1,170 @@
+.home-page {
+  min-height: 100vh;
+  background: linear-gradient(165deg, #fef7ed 0%, #faf5f0 40%, #f5f0eb 100%);
+}
+
+.home-page__main {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 4rem;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 1.5rem 0 3rem;
+}
+
+.hero__avatar {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 1.5rem;
+  background: linear-gradient(135deg, #d4a574 0%, #c4956a 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 24px rgba(180, 130, 90, 0.25);
+}
+
+.hero__avatar-inner {
+  font-size: 2.5rem;
+  line-height: 1;
+}
+
+.hero__title {
+  margin: 0 0 0.75rem;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #2d2a26;
+  letter-spacing: -0.02em;
+}
+
+.hero__name {
+  color: #8b5a2b;
+  position: relative;
+}
+
+.hero__subtitle {
+  margin: 0;
+  font-size: 1.05rem;
+  color: #6b5b4f;
+  line-height: 1.6;
+}
+
+/* Intro Section */
+.intro {
+  padding: 2rem 0;
+  border-top: 1px solid rgba(139, 90, 43, 0.15);
+}
+
+.intro__heading {
+  margin: 0 0 1rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #8b5a2b;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.intro__content {
+  color: #4a4239;
+  line-height: 1.75;
+}
+
+.intro__content p {
+  margin: 0 0 1rem;
+}
+
+.intro__content p:last-child {
+  margin-bottom: 0;
+}
+
+.intro__content strong {
+  color: #8b5a2b;
+}
+
+/* Skills Section */
+.skills {
+  padding: 2rem 0;
+  border-top: 1px solid rgba(139, 90, 43, 0.15);
+}
+
+.skills__heading {
+  margin: 0 0 1rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #8b5a2b;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.skills__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.skills__list li {
+  padding: 0.4rem 0.9rem;
+  background: rgba(139, 90, 43, 0.1);
+  color: #6b5b4f;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* CTA Section */
+.cta {
+  padding: 2.5rem 0 0;
+  text-align: center;
+  border-top: 1px solid rgba(139, 90, 43, 0.15);
+}
+
+.cta__text {
+  margin: 0 0 1.25rem;
+  font-size: 1rem;
+  color: #6b5b4f;
+}
+
+.cta__buttons {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.cta__btn {
+  padding: 0.65rem 1.5rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+}
+
+.cta__btn--primary {
+  background: linear-gradient(135deg, #8b5a2b 0%, #6f4a22 100%);
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(139, 90, 43, 0.3);
+}
+
+.cta__btn--primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(139, 90, 43, 0.35);
+}
+
+.cta__btn--secondary {
+  background: #fff;
+  color: #8b5a2b;
+  border: 2px solid rgba(139, 90, 43, 0.4);
+}
+
+.cta__btn--secondary:hover {
+  background: rgba(139, 90, 43, 0.08);
+  border-color: #8b5a2b;
+}

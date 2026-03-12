@@ -1,0 +1,49 @@
+.order-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f9fafb;
+}
+
+.order-page__main {
+  flex: 1;
+  display: flex;
+  gap: 2rem;
+  padding: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.order-page__menu {
+  flex: 1;
+  min-width: 0;
+}
+
+.menu-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.order-page__cart {
+  flex: 0 0 320px;
+}
+
+@media (max-width: 900px) {
+  .order-page__main {
+    flex-direction: column;
+  }
+
+  .order-page__cart {
+    flex: none;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+
+  .menu-grid {
+    justify-content: center;
+  }
+}

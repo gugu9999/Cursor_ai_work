@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>사과 잡기 게임</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="game-container">
+    <div class="game-header">
+      <h1>사과 잡기</h1>
+      <div class="stats">
+        <span class="score">점수: <strong id="score">0</strong></span>
+        <span class="lives">생명: <strong id="lives">❤️❤️❤️</strong></span>
+      </div>
+    </div>
+
+    <div class="game-screen" id="gameScreen">
+      <div class="start-screen" id="startScreen">
+        <h2>🍎 사과 잡기 게임 🍎</h2>
+        <p>떨어지는 사과를 바구니로 받아보세요!</p>
+        <p class="controls">조작법: ← → 방향키 또는 마우스 이동</p>
+        <button class="start-btn" id="startBtn">게임 시작</button>
+      </div>
+
+      <div class="game-over-screen hidden" id="gameOverScreen">
+        <h2>게임 오버!</h2>
+        <p>최종 점수: <strong id="finalScore">0</strong></p>
+        <button class="restart-btn" id="restartBtn">다시 하기</button>
+      </div>
+
+      <canvas id="gameCanvas"></canvas>
+      <div class="basket" id="basket">🧺</div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+.order-status {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.order-status__title {
+  margin: 0 0 1rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.order-status__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.order-status__item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.order-status__item:last-child {
+  border-bottom: none;
+}
+
+.order-status__info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+}
+
+.order-status__datetime {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #374151;
+}
+
+.order-status__menu {
+  font-size: 0.95rem;
+  color: #374151;
+}
+
+.order-status__price {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #2563eb;
+}
+
+.order-status__action {
+  flex-shrink: 0;
+}
+
+.order-status__btn {
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #fff;
+  background: #2563eb;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.order-status__btn:hover {
+  background: #1d4ed8;
+}
+
+.order-status__btn--primary {
+  background: #2563eb;
+}
+
+.order-status__done {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #059669;
+}
+
+.order-status__empty {
+  padding: 2rem;
+  text-align: center;
+  color: #9ca3af;
+  font-size: 0.95rem;
+}

@@ -1,0 +1,23 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Gradle
+.gradle/
+build/
+
+# Environment variables
+.env
+*.env.local
+
+# LLM model weights (large binary files)
+LLM_tuning/gemma-keras-gemma_1.1_instruct_2b_en/model.weights.h5
+LLM_tuning/gemma-keras-gemma_1.1_instruct_2b_en/assets/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.iml

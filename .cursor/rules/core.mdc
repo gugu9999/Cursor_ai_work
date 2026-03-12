@@ -1,0 +1,9 @@
+---
+description: "React 컴포넌트 생성 및 스타일 규칙"
+globs: ["**/*.tsx", "**/*.jsx"]
+alwaysApply: false
+---
+# Base Rules
+Always explain the reason before changing code.
+Keep changes minimal and avoid unnecessary refactors.
+If unsure, ask a clarifying question before editing

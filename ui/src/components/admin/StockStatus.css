@@ -1,0 +1,98 @@
+.stock-status {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.stock-status__title {
+  margin: 0 0 1rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.stock-status__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.stock-status__item {
+  flex: 1;
+  min-width: 180px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1rem;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+}
+
+.stock-status__name {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.stock-status__badge {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border-radius: 4px;
+  width: fit-content;
+}
+
+.stock-status__badge--normal {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.stock-status__badge--caution {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.stock-status__badge--out {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.stock-status__count {
+  font-size: 0.95rem;
+  color: #374151;
+}
+
+.stock-status__controls {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+}
+
+.stock-status__btn {
+  width: 2rem;
+  height: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: #fff;
+  background: #2563eb;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.stock-status__btn:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.stock-status__btn:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
